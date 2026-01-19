@@ -1,0 +1,57 @@
+Pylint
+Python
+Django(Beautiful Syntax)
+
+Cntrl+shift+v type short
+
+basic class
+class Person:
+	def test1(self):
+		print("Test1")
+	def test2(self):
+		print("Test2")
+
+p=Person()
+p.test1()
+p.test2()
+
+
+class Person:
+	def __init___(self,name,dept):
+		self.name=name
+		self.dept=dept
+
+
+example
+
+class Person:
+	def __init__(self,name,dept):
+		self.name=name
+		self.dept=dept
+
+
+p=Person("Dhananjay","CS")
+print(p.name)
+
+________________________________________
+
+class Person:
+	def __init__(self,name,dept):
+		self.name=name
+		self.dept=dept
+	def get_details(self):
+		return f"Name:{self.name} Department:{self.dept}"
+
+p=Person("Dhananjay","CS")
+print(p.get_details())
+____________________________________________
+
+install git on windows
+
+git status
+git add filename
+
+git commit -m "Project Intialization"
+
+dhananjay7862@gmail.com
+Dhananjay@7862
